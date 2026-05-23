@@ -1,0 +1,61 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buenos Días Mi Niña ✨</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Fondo -->
+    <div class="bg"></div>
+
+    <!-- Brillos -->
+    <div class="lights"></div>
+
+    <!-- Música -->
+    <audio id="music" loop>
+      <source src="musica1.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- Contenido -->
+    <main class="container">
+      <section class="card">
+        <div class="sun">☀</div>
+
+        <h1>Buenos días, mi niña hermosa ✨</h1>
+
+        <p class="subtitle">Solo quería recordarte algo bonito hoy 💖</p>
+
+        <div class="message-box">
+          <p id="message">
+            Espero que hoy tengas un día lleno de tranquilidad, sonrisas bonitas
+            y momentos que te hagan feliz 🌸
+          </p>
+        </div>
+
+        <div class="buttons">
+          <button class="btn pink" id="changeBtn">Otro mensajito 💌</button>
+
+          <button class="btn blue" id="musicBtn">Música 🎵</button>
+        </div>
+
+        <div class="footer">
+          <span> Ojalá hoy todo te salga bonito ✨ </span>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
